@@ -94,16 +94,15 @@ const apy = async () => {
       underlyingTokens: [NARAUSD],
       poolMeta: cooldownDays ? `${cooldownDays} day unstaking cooldown` : undefined,
       isIntrinsicSource: true,
-      url: 'https://app.nara.io/stake',
+      url: 'https://app.nara.io/swap',
     },
   ];
 };
 
 module.exports = {
-  // TODO: replace with the id from https://api.llama.fi/protocols once the TVL
-  // listing (DefiLlama-Adapters projects/nara-usd) has been merged.
+  // TODO: replace with the id from https://api.llama.fi/protocols once the TVL listing (DefiLlama-Adapters projects/nara-usd) has been merged.
   protocolId: 'REPLACE_AFTER_TVL_LISTING_MERGES',
   timetravel: false,
   apy,
-  url: 'https://app.nara.io/stake',
+  url: 'https://app.nara.io/swap',
 };
